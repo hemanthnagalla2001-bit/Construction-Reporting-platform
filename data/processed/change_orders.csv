@@ -1,0 +1,59 @@
+change_order_id,project_id,description,submitted_date,approved_date,status,cost_impact,schedule_impact_days
+CO-0001,PRJ-0001,Scope addition requested by owner,2026-06-07,2026-06-14,Approved,243925.17,23
+CO-0002,PRJ-0001,Design clarification,2026-06-09,2026-06-13,Approved,51441.02,19
+CO-0003,PRJ-0001,Material substitution,2026-06-11,2026-07-03,Approved,111223.31,19
+CO-0004,PRJ-0002,Material substitution,2025-11-14,2025-11-23,Approved,25717.37,22
+CO-0005,PRJ-0002,Scope addition requested by owner,2024-10-09,,Pending,123926.02,17
+CO-0006,PRJ-0002,Design clarification,2024-09-12,,Rejected,228742.14,11
+CO-0007,PRJ-0002,Design clarification,2025-03-26,,Pending,174591.23,22
+CO-0008,PRJ-0003,Schedule acceleration,2025-08-30,,Pending,81730.4,13
+CO-0009,PRJ-0003,Schedule acceleration,2026-05-20,2026-06-10,Approved,46527.69,19
+CO-0010,PRJ-0003,Design clarification,2026-06-01,2026-06-04,Approved,194886.95,12
+CO-0011,PRJ-0003,Schedule acceleration,2025-09-28,,Rejected,56351.85,20
+CO-0012,PRJ-0004,Design clarification,2026-04-22,2026-05-16,Approved,190167.23,-5
+CO-0013,PRJ-0005,Design clarification,2025-10-31,2025-11-13,Approved,208087.98,23
+CO-0014,PRJ-0006,Scope addition requested by owner,2025-12-11,2025-12-28,Approved,240618.51,25
+CO-0015,PRJ-0006,Design clarification,2026-05-21,2026-05-26,Approved,221687.18,30
+CO-0016,PRJ-0006,Design clarification,2026-06-12,2026-06-23,Approved,46373.72,26
+CO-0017,PRJ-0006,Unforeseen site condition,2026-04-03,2026-04-11,Approved,214590.78,-2
+CO-0018,PRJ-0007,Unforeseen site condition,2026-05-10,,Pending,163221.38,23
+CO-0019,PRJ-0007,Scope addition requested by owner,2026-06-14,2026-06-24,Approved,236718.54,11
+CO-0020,PRJ-0008,Design clarification,2024-08-26,,Pending,123621.37,-3
+CO-0021,PRJ-0008,Schedule acceleration,2025-04-07,2025-04-12,Approved,97048.49,27
+CO-0022,PRJ-0008,Schedule acceleration,2024-10-28,2024-11-10,Approved,77123.82,21
+CO-0023,PRJ-0009,Schedule acceleration,2026-05-29,2026-06-11,Approved,191745.23,16
+CO-0024,PRJ-0010,Design clarification,2026-05-17,,Rejected,146027.0,5
+CO-0025,PRJ-0010,Schedule acceleration,2026-06-14,2026-06-21,Approved,-17977.8,8
+CO-0026,PRJ-0010,Code compliance update,2026-05-15,,Pending,114750.12,17
+CO-0027,PRJ-0010,Scope addition requested by owner,2026-05-23,,Pending,155691.32,4
+CO-0028,PRJ-0011,Unforeseen site condition,2025-05-03,,Rejected,130485.66,30
+CO-0029,PRJ-0011,Schedule acceleration,2026-04-16,2026-04-22,Approved,194506.53,25
+CO-0030,PRJ-0011,Unforeseen site condition,2026-05-14,2026-05-25,Approved,204902.46,13
+CO-0031,PRJ-0011,Unforeseen site condition,2025-10-19,2025-11-02,Approved,100350.82,2
+CO-0032,PRJ-0012,Schedule acceleration,2026-05-21,2026-06-04,Approved,114051.95,18
+CO-0033,PRJ-0012,Unforeseen site condition,2026-05-09,2026-05-25,Approved,131569.12,3
+CO-0034,PRJ-0013,Material substitution,2025-12-06,,Pending,160378.91,3
+CO-0035,PRJ-0013,Design clarification,2025-12-22,,Pending,61307.19,0
+CO-0036,PRJ-0013,Schedule acceleration,2026-05-23,2026-05-30,Approved,110905.06,7
+CO-0037,PRJ-0013,Scope addition requested by owner,2025-10-01,,Rejected,20862.01,21
+CO-0038,PRJ-0013,Code compliance update,2025-12-25,,Pending,230784.42,1
+CO-0039,PRJ-0014,Scope addition requested by owner,2026-01-24,,Pending,164762.81,-1
+CO-0040,PRJ-0014,Material substitution,2026-05-05,2026-05-24,Approved,223671.61,17
+CO-0041,PRJ-0015,Unforeseen site condition,2025-12-30,,Pending,170795.47,2
+CO-0042,PRJ-0015,Design clarification,2025-10-24,,Rejected,137656.45,1
+CO-0043,PRJ-0016,Design clarification,2024-09-21,,Pending,236227.74,21
+CO-0044,PRJ-0017,Code compliance update,2026-05-29,,Pending,12016.52,6
+CO-0045,PRJ-0017,Schedule acceleration,2026-06-11,2026-06-14,Approved,138088.28,24
+CO-0046,PRJ-0017,Code compliance update,2026-05-27,2026-06-15,Approved,136722.24,1
+CO-0047,PRJ-0017,Schedule acceleration,2026-05-28,2026-06-01,Approved,117361.35,28
+CO-0048,PRJ-0018,Design clarification,2026-05-20,2026-06-04,Approved,183257.56,4
+CO-0049,PRJ-0018,Code compliance update,2026-02-03,,Pending,217655.65,8
+CO-0050,PRJ-0018,Design clarification,2026-05-14,2026-06-05,Approved,2353.3,13
+CO-0051,PRJ-0018,Material substitution,2026-06-10,2026-06-21,Approved,95702.1,5
+CO-0052,PRJ-0018,Scope addition requested by owner,2026-05-31,,Rejected,229241.86,12
+CO-0053,PRJ-0019,Unforeseen site condition,2024-11-15,2024-12-04,Approved,-17478.72,-3
+CO-0054,PRJ-0019,Design clarification,2025-02-24,2025-02-27,Approved,30863.76,22
+CO-0055,PRJ-0020,Design clarification,2026-06-08,,Pending,227448.68,2
+CO-0056,PRJ-0020,Material substitution,2026-06-13,,Rejected,47340.55,3
+CO-0057,PRJ-0020,Scope addition requested by owner,2025-12-25,,Pending,241320.88,0
+CO-0058,PRJ-0020,Design clarification,2025-10-28,,Pending,18099.98,16

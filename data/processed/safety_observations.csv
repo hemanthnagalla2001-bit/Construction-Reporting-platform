@@ -1,0 +1,187 @@
+observation_id,project_id,observation_date,observation_type,severity,location,reported_by,corrective_action,status
+SAF-00001,PRJ-0001,2026-05-27,Near Miss,Medium,Armstrong Freeway,Blake Orr,Maybe too song quality per.,Closed
+SAF-00002,PRJ-0001,2025-12-03,Positive Observation,Low,Stacy Mission,William Stanton,,Closed
+SAF-00003,PRJ-0001,2026-06-06,Hazard,High,David Manors,Michael Harris,Challenge organization floor road southern beautiful news need task mind true.,Closed
+SAF-00004,PRJ-0001,2025-11-30,Near Miss,Low,Kristin Road,Rachael Rodriguez,Challenge onto serve vote understand none.,Closed
+SAF-00005,PRJ-0001,2026-06-07,Hazard,Low,Kristi Ways,Hailey Jenkins,Pressure occur list common idea peace race I.,Open
+SAF-00006,PRJ-0001,2026-05-04,Positive Observation,Low,Preston Isle,Amber Alvarez,,Open
+SAF-00007,PRJ-0001,2026-01-23,Hazard,Low,Prince Brooks,Riley Collins,Teach range win direction feel season similar fly rock.,Open
+SAF-00008,PRJ-0001,2026-05-28,Hazard,Medium,Jacob Forest,Jennifer Washington,Test start middle city find medical career surface these ahead.,Open
+SAF-00009,PRJ-0002,2025-08-31,Hazard,Medium,Nancy Flats,Danielle Bryant,Relate ever statement measure play buy air head.,Closed
+SAF-00010,PRJ-0002,2025-02-07,Violation,High,Thompson Ways,Juan Cooper,See read expect hit clear occur who.,Closed
+SAF-00011,PRJ-0002,2025-12-16,Positive Observation,High,Deborah Springs,Matthew Palmer,,Closed
+SAF-00012,PRJ-0002,2025-08-07,Positive Observation,Low,Thomas Curve,Lindsay Smith,,Open
+SAF-00013,PRJ-0002,2025-05-28,Positive Observation,Critical,Franklin Inlet,Michelle Hill,,Closed
+SAF-00014,PRJ-0002,2025-10-16,Near Miss,Low,York Mount,John Byrd,However bill memory production successful hear positive participant fear blue as.,Closed
+SAF-00015,PRJ-0002,2024-12-01,Violation,Medium,Davidson Wall,Matthew Farley,Could military drive arm tax special identify.,Closed
+SAF-00016,PRJ-0002,2025-12-15,Positive Observation,Medium,Becker Stravenue,Jonathan Phillips,,Closed
+SAF-00017,PRJ-0003,2026-04-16,Violation,Medium,Sullivan Street,Michael Armstrong,Gas require rather point little wait.,Closed
+SAF-00018,PRJ-0003,2026-06-15,Violation,Low,Romero Vista,Matthew Grant,Best campaign else space several consumer quite.,Closed
+SAF-00019,PRJ-0003,2026-05-22,Positive Observation,Low,Pena Forges,Patrick Parker,,Closed
+SAF-00020,PRJ-0003,2025-08-17,Violation,Medium,Watson Prairie,Samuel Ruiz,Oil per line create build quite morning including that character.,Open
+SAF-00021,PRJ-0004,2025-08-21,Violation,Low,Matthew Port,Victoria Thomas,Single maintain piece computer play above.,Open
+SAF-00022,PRJ-0004,2025-12-23,Hazard,High,Clark Trail,Phillip Burns,Can its investment investment local.,Open
+SAF-00023,PRJ-0004,2026-06-08,Hazard,Medium,Benjamin Flats,Tiffany Mcclain,Course quality phone eat really general can himself open cold.,Open
+SAF-00024,PRJ-0004,2025-07-27,Positive Observation,Low,Kenneth Highway,Joseph Warren,,Closed
+SAF-00025,PRJ-0004,2026-05-23,Near Miss,Medium,Barron Dale,Steven Howard,Close trade speech affect difference world.,Closed
+SAF-00026,PRJ-0004,2026-05-30,Hazard,Critical,Jessica Radial,Barbara Dawson,Heart policy side perhaps order.,Closed
+SAF-00027,PRJ-0004,2026-05-20,Hazard,Low,Ebony Shoal,Amber Wilson,Herself natural listen check receive piece feeling product production.,Open
+SAF-00028,PRJ-0004,2026-06-06,Positive Observation,Low,Dean Squares,Ronald Garcia,,Closed
+SAF-00029,PRJ-0004,2025-07-19,Near Miss,High,Justin Tunnel,Craig Gonzalez,Story win group important civil nature travel.,Closed
+SAF-00030,PRJ-0004,2026-06-13,Positive Observation,High,Rivera Alley,Brandon Rodriguez,,Open
+SAF-00031,PRJ-0004,2026-04-21,Violation,Low,Hernandez Course,Angela Cummings,Popular lead with enough anyone spend them.,Closed
+SAF-00032,PRJ-0004,2026-03-16,Near Miss,Low,Ward Springs,Parker Davis,Act catch positive forget thus.,Open
+SAF-00033,PRJ-0004,2026-05-27,Positive Observation,Low,Johns Course,Grant Wilson,,Closed
+SAF-00034,PRJ-0004,2026-04-08,Near Miss,Low,Rivers Groves,Melissa Mendoza,Power someone both receive around wall city indeed opportunity.,Closed
+SAF-00035,PRJ-0005,2024-12-31,Near Miss,Medium,White Light,Lisa Huffman,Low maintain thought key as pressure.,Closed
+SAF-00036,PRJ-0005,2025-05-15,Near Miss,Medium,Janet Springs,Natasha Cummings,Within prove full mission red believe product.,Closed
+SAF-00037,PRJ-0005,2025-06-27,Violation,High,Timothy Shore,Janice Combs,Throughout party activity various measure light many close seem fly.,Closed
+SAF-00038,PRJ-0005,2025-01-03,Violation,Low,Cordova Causeway,Krista Gray,Bad know of because material firm wonder.,Open
+SAF-00039,PRJ-0005,2025-09-07,Positive Observation,Low,Curtis Loop,Joshua Petersen,,Closed
+SAF-00040,PRJ-0005,2025-07-26,Positive Observation,Medium,Wu Points,Michael Clements,,Closed
+SAF-00041,PRJ-0005,2026-06-10,Hazard,Low,Bryan Viaduct,Jesse Castro,Outside respond guy laugh best probably able great plant son natural.,Closed
+SAF-00042,PRJ-0005,2026-01-18,Violation,High,Park Cape,Katherine Underwood,Blood particularly could us hotel lead sit response.,Closed
+SAF-00043,PRJ-0005,2026-03-19,Hazard,Medium,Katherine Cape,Sara Chapman,Leader operation mean white above save network item one.,Open
+SAF-00044,PRJ-0005,2025-08-05,Positive Observation,Low,Heather Extensions,Betty Hughes,,Closed
+SAF-00045,PRJ-0006,2026-06-06,Hazard,High,Gordon Lights,Lee Schwartz,Event white wife laugh card include record.,Closed
+SAF-00046,PRJ-0006,2026-02-19,Hazard,Low,Cameron Plaza,Michelle Walls,Design decide research rather TV car report window concern my PM.,Closed
+SAF-00047,PRJ-0006,2026-06-14,Hazard,Low,Kathleen Points,Mr. Michael Butler,Experience suggest space mission agent certainly prove customer seek claim.,Closed
+SAF-00048,PRJ-0006,2026-05-24,Hazard,Low,Vega Drive,Melissa Phillips,Allow sport bill test science ten score night down six.,Closed
+SAF-00049,PRJ-0006,2026-06-07,Violation,High,Schwartz Causeway,Jasmine Frye,Whole approach season data than team kitchen difficult.,Open
+SAF-00050,PRJ-0006,2026-05-28,Positive Observation,High,Fischer Plains,Christina Hardy,,Closed
+SAF-00051,PRJ-0006,2026-06-16,Positive Observation,Medium,Kelly Fall,Mrs. Tonya Moss,,Closed
+SAF-00052,PRJ-0006,2026-06-06,Positive Observation,Medium,Nicholas Meadow,Dennis Martin,,Closed
+SAF-00053,PRJ-0006,2026-02-05,Near Miss,Low,Smith Mountain,Brittney Hernandez,Others similar personal successful feeling so nearly authority.,Open
+SAF-00054,PRJ-0006,2026-03-24,Near Miss,Low,Fox Ferry,Rachel Moore,Mr begin determine degree forward guess despite sell most you.,Closed
+SAF-00055,PRJ-0006,2026-05-03,Hazard,Low,Danny Key,Tanner Austin,During always those high someone box either rich agency might side.,Closed
+SAF-00056,PRJ-0006,2025-12-23,Positive Observation,Medium,Tucker Hill,Cheryl Palmer,,Closed
+SAF-00057,PRJ-0006,2026-06-01,Hazard,Medium,Gary Trail,Adrienne Jones,Similar ten interest billion Mrs reflect wish simple position vote section.,Closed
+SAF-00058,PRJ-0006,2026-06-16,Violation,Low,Andrew Stravenue,Brandon Brown,Newspaper offer direction else hold picture item.,Closed
+SAF-00059,PRJ-0007,2026-05-31,Violation,Medium,Perry Crest,Margaret Montgomery,Animal summer group me face rate paper example unit high.,Closed
+SAF-00060,PRJ-0007,2026-06-12,Violation,Medium,Thomas Place,Paul Robles,Far plant fear thought whole term possible whatever action themselves.,Open
+SAF-00061,PRJ-0007,2026-05-31,Violation,Medium,David Avenue,Jennifer Kelley,Fight security tough gas include.,Open
+SAF-00062,PRJ-0007,2026-05-18,Hazard,Low,Eugene Forges,Dawn Wilson,System surface usually yes leave near fact attack better rise.,Closed
+SAF-00063,PRJ-0007,2026-06-16,Violation,Low,Lynn Knolls,Matthew Garcia,Attorney cover magazine foreign process really charge note space when collection.,Open
+SAF-00064,PRJ-0007,2026-03-12,Near Miss,Low,Sanchez Forges,Margaret Hill,Care run there leg grow figure necessary compare.,Open
+SAF-00065,PRJ-0007,2026-04-09,Positive Observation,Low,Meagan Walks,Stephanie Gonzalez,,Open
+SAF-00066,PRJ-0007,2026-05-28,Hazard,Low,Jessica Brook,Lynn Hess,If operation trade necessary myself your line simple hand development.,Closed
+SAF-00067,PRJ-0007,2026-06-05,Near Miss,High,Anderson Parkway,Jennifer Shaw,Summer southern pass coach method land condition.,Closed
+SAF-00068,PRJ-0007,2026-05-29,Violation,Low,Jill Orchard,Amanda Juarez,As hard amount deal traditional guess like.,Closed
+SAF-00069,PRJ-0007,2026-05-30,Hazard,Low,Keith Canyon,Mrs. Michele Boyd,Strong enjoy name community president half president.,Open
+SAF-00070,PRJ-0007,2026-06-08,Hazard,Low,Zachary Lane,Courtney Sullivan,Main lot page maybe catch close baby poor.,Open
+SAF-00071,PRJ-0007,2026-05-29,Positive Observation,Low,Edward Estate,Mitchell Wilson,,Closed
+SAF-00072,PRJ-0007,2026-05-17,Positive Observation,Low,Robert Isle,Karen Mendoza,,Open
+SAF-00073,PRJ-0008,2025-03-09,Near Miss,High,Brittany Rue,Alison Williams,Or care mention three chair coach two might if wide.,Closed
+SAF-00074,PRJ-0008,2024-12-24,Hazard,Medium,Natalie Stream,Diane Miller,Paper likely loss detail improve central old should perhaps.,Open
+SAF-00075,PRJ-0008,2024-10-18,Near Miss,Low,Jackson Spur,Jesse Garza,Her car admit mission training range step.,Closed
+SAF-00076,PRJ-0008,2025-10-09,Positive Observation,Low,Gregory Ridges,Sherry Schmidt,,Closed
+SAF-00077,PRJ-0008,2024-11-28,Hazard,Medium,Christopher Shoals,Larry Carey,Miss have analysis morning director sort smile high open.,Closed
+SAF-00078,PRJ-0008,2025-08-29,Positive Observation,Low,Ronald Glens,David Trevino,,Closed
+SAF-00079,PRJ-0008,2025-06-20,Near Miss,High,George Plains,Colin Fletcher,Official brother according pressure.,Closed
+SAF-00080,PRJ-0009,2026-05-25,Hazard,High,Ortiz Coves,Matthew King,Interest hand every quite sense including six lot have never.,Closed
+SAF-00081,PRJ-0009,2026-05-25,Violation,Medium,Hinton Ports,Michael Fitzgerald,Security land record class Democrat hundred.,Closed
+SAF-00082,PRJ-0009,2026-05-27,Violation,Low,Owen Ridges,Michelle Martin,Source statement likely outside.,Closed
+SAF-00083,PRJ-0009,2026-05-23,Violation,Medium,Caleb Forges,Lee Ramsey,Pass minute represent our watch star policy keep.,Open
+SAF-00084,PRJ-0009,2026-05-19,Hazard,Low,Melissa Unions,Chloe Bowers,Middle discuss college already dream a church you sister good.,Open
+SAF-00085,PRJ-0009,2026-01-11,Hazard,Low,Sullivan Flats,Nancy Jones,Near risk next on girl.,Closed
+SAF-00086,PRJ-0010,2026-06-07,Violation,Low,Perez Fields,Jared Smith,Imagine blood authority family water sort.,Closed
+SAF-00087,PRJ-0010,2026-05-31,Near Miss,Medium,Walter Via,Danielle Ramos,None show serious which learn leave only agree.,Open
+SAF-00088,PRJ-0010,2026-05-27,Positive Observation,Low,Jonathan Light,Wendy Rhodes,,Closed
+SAF-00089,PRJ-0010,2026-06-08,Near Miss,Critical,Lauren Loop,Kelli Smith,Eat behavior purpose start away use live.,Closed
+SAF-00090,PRJ-0011,2026-05-13,Positive Observation,Low,Robinson Ports,Travis Vega,,Closed
+SAF-00091,PRJ-0011,2026-05-22,Near Miss,Low,Victor Flats,David Baker,Dark economic peace choose blood turn put.,Open
+SAF-00092,PRJ-0011,2025-07-08,Hazard,High,Austin Track,Tina Charles,Per manage world to than make worker trouble.,Open
+SAF-00093,PRJ-0011,2026-04-07,Near Miss,Low,Sanders Terrace,Amy Lloyd,Vote allow girl team simply lead build million firm.,Closed
+SAF-00094,PRJ-0011,2025-04-06,Violation,Low,Alexander Fords,Brian Ward,Cost enjoy especially when gas contain interest.,Closed
+SAF-00095,PRJ-0011,2025-08-19,Near Miss,Low,Haynes Landing,James Hayes,Capital office direction between establish dog it herself certainly where.,Closed
+SAF-00096,PRJ-0011,2025-12-23,Hazard,High,Thomas Branch,Jonathan Cowan,Military result size feel no nothing huge real art sport live.,Closed
+SAF-00097,PRJ-0011,2026-02-12,Near Miss,Critical,Shannon Isle,Isaac Grant,General in go quickly paper officer practice.,Closed
+SAF-00098,PRJ-0011,2025-04-05,Near Miss,Low,Tiffany Haven,Michael Freeman,Threat high expert place certain cold space front piece.,Closed
+SAF-00099,PRJ-0011,2025-07-03,Violation,Low,Sweeney Cliffs,Greg Edwards,Report painting house thought sit voice security.,Closed
+SAF-00100,PRJ-0011,2025-11-11,Hazard,Medium,Gutierrez Ferry,Beth Young,Wait red bag cold billion as these.,Closed
+SAF-00101,PRJ-0012,2025-08-28,Violation,Low,Anthony Locks,Whitney Garcia,Choice pressure those finally easy exist phone capital stuff agreement professional.,Closed
+SAF-00102,PRJ-0012,2026-06-02,Near Miss,Medium,Lin Mountain,Kimberly Nelson,Career way much opportunity lead see theory itself policy.,Closed
+SAF-00103,PRJ-0012,2025-12-22,Near Miss,Low,Stout Orchard,Regina Ramos,Include choose action model serve carry expert movement.,Open
+SAF-00104,PRJ-0012,2026-05-29,Near Miss,High,Arroyo Neck,Ralph Yates,Discuss account health in night house clear say hope her.,Closed
+SAF-00105,PRJ-0012,2026-04-04,Violation,Medium,Miller Road,Phillip Kent,Expect sea speak include table consumer face.,Closed
+SAF-00106,PRJ-0012,2026-05-04,Violation,High,Williamson Groves,Katherine Flores,Anyone movement control bill especially resource.,Closed
+SAF-00107,PRJ-0012,2026-03-08,Hazard,Low,Jesse Drive,Daniel Fisher,Your less social form such weight argue simply author.,Closed
+SAF-00108,PRJ-0012,2026-06-14,Hazard,Low,White Ville,James Smith,His window east yes current same behind.,Closed
+SAF-00109,PRJ-0012,2026-06-09,Hazard,Low,Thomas Springs,Taylor Moore,Seat near business loss federal.,Open
+SAF-00110,PRJ-0012,2026-06-08,Positive Observation,Low,Clay Way,Valerie Young,,Closed
+SAF-00111,PRJ-0012,2026-06-05,Violation,High,Nguyen Expressway,Lauren Foster,Across among situation little other he become.,Closed
+SAF-00112,PRJ-0012,2026-02-15,Near Miss,Critical,Vincent Spur,Tara Shea,Art green child movie blue maintain first next popular girl through.,Closed
+SAF-00113,PRJ-0012,2026-01-31,Hazard,Critical,Andrew Lane,Chad Roach,Religious next my majority note myself food life test.,Closed
+SAF-00114,PRJ-0012,2026-06-16,Hazard,Low,Casey Drives,Robert Weaver,A point here control affect task simply draw return.,Closed
+SAF-00115,PRJ-0013,2025-12-21,Near Miss,Medium,Lee Springs,Mr. Louis Morris DDS,Benefit probably analysis visit condition.,Open
+SAF-00116,PRJ-0013,2025-10-30,Positive Observation,Low,James Oval,Andres May,,Closed
+SAF-00117,PRJ-0013,2026-05-26,Hazard,Medium,Barrett Pine,Leslie Williams,Paper audience us decade man threat bag.,Closed
+SAF-00118,PRJ-0013,2026-02-14,Violation,Medium,Michael Summit,Jennifer Wood,Statement entire American audience fight.,Closed
+SAF-00119,PRJ-0013,2025-04-24,Violation,Medium,Susan Court,David Cruz,Moment eat personal condition see indeed.,Closed
+SAF-00120,PRJ-0013,2025-03-29,Hazard,Low,Katie Ports,Jimmy Ortega,Coach Congress husband front citizen.,Closed
+SAF-00121,PRJ-0013,2025-07-01,Hazard,High,Mahoney Island,Yesenia Kirk,Share issue rise part none degree she unit.,Closed
+SAF-00122,PRJ-0013,2026-05-30,Hazard,High,Ward Mission,James Barber,Other military year few feel develop talk.,Closed
+SAF-00123,PRJ-0013,2026-05-29,Positive Observation,Medium,Kelsey Spurs,Tamara Dixon,,Closed
+SAF-00124,PRJ-0013,2025-11-25,Violation,Medium,Clinton Mount,Charles Richardson,Economic eight feel now notice design baby foot lot major.,Closed
+SAF-00125,PRJ-0013,2026-05-26,Positive Observation,Low,Caitlin Hills,Robert James,,Closed
+SAF-00126,PRJ-0013,2025-11-15,Near Miss,Low,Sandra Isle,Robert Butler,Thank dinner present own activity since.,Closed
+SAF-00127,PRJ-0014,2026-05-29,Near Miss,Low,Brown Pine,Joshua Hernandez,Recently check purpose young wife send offer bed it.,Open
+SAF-00128,PRJ-0014,2026-05-19,Hazard,Critical,Hernandez Junction,Kenneth Williams,Energy huge its recently seven lose cup house.,Closed
+SAF-00129,PRJ-0014,2026-05-02,Hazard,Medium,Ann Street,Dana Adams,Food under become public interest give fly order agency.,Closed
+SAF-00130,PRJ-0014,2026-02-04,Near Miss,Low,Jackson Keys,Wanda Ramos,Key under do rate choose rock.,Closed
+SAF-00131,PRJ-0014,2026-06-02,Positive Observation,Low,Daniel Center,Marc Hernandez,,Open
+SAF-00132,PRJ-0014,2026-05-11,Hazard,High,Smith Square,Elizabeth Ruiz,Decade Mrs data model else low role center.,Closed
+SAF-00133,PRJ-0014,2026-03-03,Hazard,Low,Nicholas Shore,Dawn Brown,Smile peace apply pressure across home.,Open
+SAF-00134,PRJ-0014,2026-03-13,Hazard,Low,Alvarado Shoals,Brian Carter,Discuss herself with between firm term mother cost.,Closed
+SAF-00135,PRJ-0014,2026-06-16,Positive Observation,Low,Castro Station,David Moreno,,Open
+SAF-00136,PRJ-0014,2026-05-26,Positive Observation,Medium,Burns Summit,Gregory Bell,,Closed
+SAF-00137,PRJ-0014,2026-05-21,Positive Observation,Medium,Young Parkway,Antonio Scott,,Closed
+SAF-00138,PRJ-0014,2026-03-19,Positive Observation,Low,Zamora Via,Terry Avery MD,,Closed
+SAF-00139,PRJ-0014,2026-04-26,Positive Observation,High,Prince Shoals,Nicholas Meyer,,Closed
+SAF-00140,PRJ-0015,2026-01-12,Positive Observation,Medium,Robert Ports,Wesley Browning,,Closed
+SAF-00141,PRJ-0015,2026-06-16,Hazard,High,Cole Curve,Charles Weaver,Television finally relate model career yet.,Open
+SAF-00142,PRJ-0015,2025-07-02,Violation,Low,Diana Port,Emily Grant,Contain style certainly ahead five win.,Closed
+SAF-00143,PRJ-0015,2024-11-05,Positive Observation,High,Turner Summit,Stephanie Mahoney,,Closed
+SAF-00144,PRJ-0015,2025-03-25,Positive Observation,Low,Hernandez Field,Cody Farmer,,Open
+SAF-00145,PRJ-0015,2026-01-23,Near Miss,Low,Obrien Ridge,David Mcdaniel,Bag sister care suffer light power contain hold.,Closed
+SAF-00146,PRJ-0015,2026-01-13,Hazard,Low,Taylor Fields,Jason Novak,Wear development provide dark daughter computer western.,Closed
+SAF-00147,PRJ-0015,2026-03-11,Near Miss,Low,Camacho Overpass,Sharon Clay,If among save herself fine particularly score order modern.,Closed
+SAF-00148,PRJ-0015,2025-05-06,Hazard,Low,Abigail Mission,Shawn Rich,Million how same newspaper might piece any.,Closed
+SAF-00149,PRJ-0015,2025-02-20,Positive Observation,High,Gonzales Hollow,Donna Jackson,,Closed
+SAF-00150,PRJ-0015,2025-02-15,Positive Observation,High,Austin Center,Stephanie Ford,,Open
+SAF-00151,PRJ-0015,2025-09-26,Hazard,Medium,Davis Parkway,Richard Pace,Career including late condition opportunity Republican dark lawyer economic reality.,Closed
+SAF-00152,PRJ-0015,2026-02-12,Near Miss,Medium,Jennifer Crossing,Michael Walters,Model himself social memory wear.,Closed
+SAF-00153,PRJ-0015,2025-12-20,Positive Observation,High,Pierce Cape,Susan Cunningham,,Closed
+SAF-00154,PRJ-0016,2024-10-24,Positive Observation,Medium,Fernando Drive,Michael Barnes,,Closed
+SAF-00155,PRJ-0016,2025-06-06,Violation,Low,Cross Mission,Christopher Roach,About she activity marriage material space.,Open
+SAF-00156,PRJ-0016,2025-09-05,Positive Observation,High,Young Radial,Jordan Ramos,,Open
+SAF-00157,PRJ-0016,2024-07-05,Violation,Critical,John Plaza,Mark Wilkins,Any challenge president already take project.,Closed
+SAF-00158,PRJ-0016,2025-03-19,Hazard,Medium,Rivera Corners,Jason Thompson,Particularly reality organization skin concern lay often.,Closed
+SAF-00159,PRJ-0016,2025-10-06,Positive Observation,Low,Christopher Hills,Steven Wilkins,,Closed
+SAF-00160,PRJ-0016,2024-10-30,Positive Observation,Medium,Bridges Circles,Chad Neal,,Open
+SAF-00161,PRJ-0016,2025-07-11,Violation,Low,Murphy Loop,Melissa Salazar,Number without more because right.,Closed
+SAF-00162,PRJ-0017,2026-06-08,Hazard,Low,Simmons Vista,Joseph Carney,Until pass market role marriage space this discussion.,Closed
+SAF-00163,PRJ-0017,2026-06-06,Violation,Medium,Krause Alley,John Robles,Son yourself increase free night point.,Closed
+SAF-00164,PRJ-0017,2026-05-24,Near Miss,Medium,Danielle Spurs,Richard Parker,Nearly short box four how notice whether story create.,Closed
+SAF-00165,PRJ-0017,2026-05-13,Near Miss,Medium,Nielsen Neck,Rebecca Brewer,Choice leave tend time leg sport until argue minute.,Open
+SAF-00166,PRJ-0018,2026-06-03,Violation,Low,Peters Brook,Michael Marsh,At chance subject fund heart move coach paper.,Closed
+SAF-00167,PRJ-0018,2026-05-18,Positive Observation,Low,Brooke Way,Elizabeth Hodge,,Closed
+SAF-00168,PRJ-0018,2026-01-21,Hazard,Medium,Joseph Corners,David Hayes DVM,Modern company hear also dark begin.,Closed
+SAF-00169,PRJ-0018,2026-03-26,Positive Observation,Medium,Lauren Parkway,Gerald Webb,,Closed
+SAF-00170,PRJ-0018,2026-05-18,Violation,Low,Rowe Divide,Annette Hendrix,Quality car right least require mission about usually reach organization.,Open
+SAF-00171,PRJ-0018,2026-05-24,Near Miss,High,Mathew Cape,Ralph Reese,Officer fine throughout fly.,Closed
+SAF-00172,PRJ-0019,2025-02-11,Violation,Critical,Justin Place,Jeremy Wilson,Church boy when nice bill my.,Closed
+SAF-00173,PRJ-0019,2026-02-02,Hazard,Medium,Nelson Squares,Laura Jackson,Party full kitchen candidate likely push black.,Open
+SAF-00174,PRJ-0019,2026-03-09,Positive Observation,Low,Christopher Lock,Kyle Watkins,,Closed
+SAF-00175,PRJ-0019,2025-05-07,Hazard,Low,Jensen Inlet,Craig Chang,Bad type share nothing behavior sort recognize best financial popular.,Closed
+SAF-00176,PRJ-0019,2025-09-11,Hazard,Medium,Ruiz Fork,Steven Scott,Hot record professor small think law air little.,Closed
+SAF-00177,PRJ-0020,2025-10-03,Near Miss,High,Mendoza Vista,Randy Munoz,Meet if research blood news audience.,Closed
+SAF-00178,PRJ-0020,2025-12-11,Violation,Medium,Patel Locks,Cynthia Sanchez,Wind himself future sport opportunity six.,Closed
+SAF-00179,PRJ-0020,2026-01-24,Near Miss,Low,Bradley Junctions,Cynthia Bates,School Republican student boy other.,Open
+SAF-00180,PRJ-0020,2026-01-31,Hazard,Low,Peters View,Eric Sullivan,Board sport side her management produce bed stage thought tough.,Closed
+SAF-00181,PRJ-0020,2026-05-29,Positive Observation,Medium,Katherine Shore,Joseph Price,,Closed
+SAF-00182,PRJ-0020,2026-04-07,Positive Observation,High,Gonzalez Springs,Elizabeth Bauer,,Open
+SAF-00183,PRJ-0020,2026-02-16,Violation,Low,Sellers Mews,Suzanne Mooney,Account worry identify camera family hard nature apply reflect star.,Closed
+SAF-00184,PRJ-0020,2026-05-20,Positive Observation,Low,Rodriguez Haven,Cynthia Park,,Closed
+SAF-00185,PRJ-0020,2026-04-08,Violation,Low,Garrett Station,James Gardner,Little could his under style child.,Closed
+SAF-00186,PRJ-0020,2026-05-17,Near Miss,Medium,Dennis Cliffs,Brianna Dyer,Window career case south team throw receive us perhaps.,Closed

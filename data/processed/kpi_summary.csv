@@ -1,0 +1,2 @@
+total_budget,actual_cost,committed_cost,cost_variance,cost_variance_pct,forecast_at_completion,inspection_pass_rate,open_inspection_count,overdue_rfi_count,overdue_submittal_count,document_approval_rate,change_order_value,manpower_utilization_rate,equipment_utilization_rate,safety_observation_count,average_project_health_score,active_project_count,total_project_count
+108541402.6,121910262.37,15046836.1,-13368859.77,-12.32,163494888.05,71.9,31,27,20,76.7,4146732.61,79.4,80.3,186,74.7,5,20
