@@ -1,0 +1,21 @@
+project_id,project_name,client_name,project_manager,location,project_type,status,start_date,planned_end_date,actual_end_date,total_budget
+PRJ-0001,North Judithbury Plaza,Taylor Inc,Stephanie Miller,"Johnsonland, IL",Commercial,On Hold,2025-10-25,2025-10-25,,3316256.32
+PRJ-0002,New Carolyn Tower,"Gonzalez, Santos and Gardner",Kevin Pacheco,"Port Lindachester, MA",Residential,Delayed,2024-08-07,2025-03-19,,865500.81
+PRJ-0003,Ericmouth Center,Davis Inc,Gregory Baker,"Lake Stephenville, MS",Industrial,Active,2025-06-23,2026-09-04,,6954318.22
+PRJ-0004,New Kellystad Tower,"Lee, Jones and Stanley",Victoria Wyatt,"South Joshuastad, GA",Residential,On Hold,2025-07-06,2026-08-19,,9808450.25
+PRJ-0005,Michaelview Bridge,"Zuniga, Wong and Lynch",Nicholas Martin,"Nelsonside, IN",Commercial,On Hold,2024-12-11,2025-11-30,,2288014.25
+PRJ-0006,Meganton Bridge,Underwood LLC,Austin Gentry,"Jasonfort, MO",Infrastructure,Active,2025-11-14,2026-11-23,,4628262.88
+PRJ-0007,Thomasberg Complex,Mcgee PLC,Kevin Hurst,"Coxberg, NY",Commercial,Active,2026-01-03,2027-02-22,,11690831.29
+PRJ-0008,Daviston Center,Hernandez and Sons,Jennifer Brown,"Carlsonmouth, NC",Commercial,On Hold,2024-07-31,2025-06-26,,7139549.67
+PRJ-0009,Tashatown Tower,"Le, Maldonado and Herrera",Martin Rodriguez,"Mooretown, VA",Residential,Completed,2026-01-01,2027-06-03,2027-07-02,3827961.58
+PRJ-0010,Teresaburgh Bridge,"Gaines, Harrell and Evans",Lisa Hernandez,"New Stephanie, NC",Residential,On Hold,2025-11-05,2026-11-14,,5714218.48
+PRJ-0011,New Mariotown Center,Hickman LLC,David Bradley,"North Jessicaland, WV",Commercial,Completed,2025-02-02,2026-01-29,2026-02-20,3570244.95
+PRJ-0012,East Donna Bridge,"Martin, Rose and Obrien",Tanya Campos,"Lake Larry, TN",Residential,Completed,2025-08-25,2026-11-21,2026-11-11,5815992.44
+PRJ-0013,Samuelhaven Complex,Martinez-Walker,Kevin Hall,"North Chad, SC",Infrastructure,Completed,2025-03-21,2025-10-15,2025-09-27,9758026.71
+PRJ-0014,East Carloston Complex,Jones-Young,Cindy Anderson,"Sanchezfort, AS",Industrial,On Hold,2025-12-11,2026-09-25,,2945205.26
+PRJ-0015,Leeville Center,"Jordan, Henderson and Owens",Megan Joyce,"North Richardmouth, AS",Infrastructure,On Hold,2024-11-04,2025-07-15,,2105748.67
+PRJ-0016,East Jamesside Plaza,Taylor-White,Shannon Jones,"North Deniseside, MP",Industrial,Delayed,2024-06-28,2025-08-01,,4662959.1
+PRJ-0017,North Sarabury Plaza,Russell Group,James Brown,"Smithfurt, KS",Industrial,Active,2025-11-15,2026-06-07,,2257675.17
+PRJ-0018,Mitchellside Complex,"Higgins, Moore and Phillips",Lauren Daniels,"Brianshire, NJ",Infrastructure,Delayed,2025-12-13,2026-12-25,,7352716.93
+PRJ-0019,North Susan Facility,York Inc,Megan Young,"New Johnton, RI",Infrastructure,Active,2024-07-30,2025-01-31,,8339669.24
+PRJ-0020,South Dianeshire Complex,"Stewart, Green and Santiago",Derek Anderson,"Stephenland, AL",Commercial,On Hold,2025-03-05,2025-10-28,,5499800.38

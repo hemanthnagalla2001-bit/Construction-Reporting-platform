@@ -1,0 +1,14 @@
+change_order_id,project_id,description,submitted_date,approved_date,status,cost_impact,schedule_impact_days
+CO-0001,PRJ-0001,Scope addition requested by owner,2026-06-07,2026-06-14,Approved,243925.17,23
+CO-0002,PRJ-0001,Design clarification,2026-06-09,2026-06-13,Approved,51441.02,19
+CO-0003,PRJ-0001,Material substitution,2026-06-11,2026-07-03,Approved,111223.31,19
+CO-0004,PRJ-0002,Material substitution,2025-11-14,2025-11-23,Approved,25717.37,22
+CO-0005,PRJ-0002,Scope addition requested by owner,2024-10-09,,Pending,123926.02,17
+CO-0006,PRJ-0002,Design clarification,2024-09-12,,Rejected,228742.14,11
+CO-0007,PRJ-0002,Design clarification,2025-03-26,,Pending,174591.23,22
+CO-0008,PRJ-0003,Schedule acceleration,2025-08-30,,Pending,81730.4,13
+CO-0009,PRJ-0003,Schedule acceleration,2026-05-20,2026-06-10,Approved,46527.69,19
+CO-0010,PRJ-0003,Design clarification,2026-06-01,2026-06-04,Approved,194886.95,12
+CO-0011,PRJ-0003,Schedule acceleration,2025-09-28,,Rejected,56351.85,20
+CO-0012,PRJ-0004,Design clarification,2026-04-22,2026-05-16,Approved,190167.23,-5
+CO-0013,PRJ-0005,Design clarification,2025-10-31,2025-11-13,Approved,208087.98,23

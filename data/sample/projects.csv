@@ -1,0 +1,6 @@
+project_id,project_name,client_name,project_manager,location,project_type,status,start_date,planned_end_date,actual_end_date,total_budget
+PRJ-0001,North Judithbury Plaza,Taylor Inc,Stephanie Miller,"Johnsonland, IL",Commercial,On Hold,2025-10-25,2025-10-25,,3316256.32
+PRJ-0002,New Carolyn Tower,"Gonzalez, Santos and Gardner",Kevin Pacheco,"Port Lindachester, MA",Residential,Delayed,2024-08-07,2025-03-19,,865500.81
+PRJ-0003,Ericmouth Center,Davis Inc,Gregory Baker,"Lake Stephenville, MS",Industrial,Active,2025-06-23,2026-09-04,,6954318.22
+PRJ-0004,New Kellystad Tower,"Lee, Jones and Stanley",Victoria Wyatt,"South Joshuastad, GA",Residential,On Hold,2025-07-06,2026-08-19,,9808450.25
+PRJ-0005,Michaelview Bridge,"Zuniga, Wong and Lynch",Nicholas Martin,"Nelsonside, IN",Commercial,On Hold,2024-12-11,2025-11-30,,2288014.25

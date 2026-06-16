@@ -1,0 +1,70 @@
+inspection_id,project_id,inspection_type,scheduled_date,completed_date,inspector_name,result,status
+INS-00001,PRJ-0001,Safety,2025-12-04,2025-12-08,Zachary Ferrell,Pass,Closed
+INS-00002,PRJ-0001,Plumbing,2026-05-24,2026-05-26,Daniel Baker,Pass,Closed
+INS-00003,PRJ-0001,Structural,2026-06-09,2026-06-13,Shirley Suarez,Pass,Closed
+INS-00004,PRJ-0001,Plumbing,2026-05-19,2026-05-19,Christopher Bass,Conditional Pass,Closed
+INS-00005,PRJ-0001,Structural,2026-06-12,2026-06-15,Lisa Archer,Pass,Closed
+INS-00006,PRJ-0001,Final,2026-05-31,2026-06-04,Aimee Montoya,Conditional Pass,Closed
+INS-00007,PRJ-0001,Plumbing,2026-06-14,2026-06-18,Matthew Mcmillan,,Closed
+INS-00008,PRJ-0001,Fire,2026-06-02,2026-06-03,Brian Rodriguez,Pass,Closed
+INS-00009,PRJ-0002,Fire,2025-03-02,2025-03-04,Denise Jacobs,Pass,Closed
+INS-00010,PRJ-0002,Fire,2024-12-23,2024-12-24,Christina Walters,Pass,Closed
+INS-00011,PRJ-0002,Final,2025-01-15,2025-01-19,John Whitehead,Pass,Closed
+INS-00012,PRJ-0002,Plumbing,2024-12-06,2024-12-07,Anna Henderson,Fail,Closed
+INS-00013,PRJ-0002,Final,2025-10-04,2025-10-06,Aaron Wise,Pass,Closed
+INS-00014,PRJ-0002,Electrical,2025-05-14,2025-05-15,Deborah Figueroa,Pass,Closed
+INS-00015,PRJ-0002,Fire,2024-09-02,2024-09-06,Jessica Smith,Pass,Closed
+INS-00016,PRJ-0002,Final,2026-03-10,2026-03-14,Stephen Mckee,Pass,Closed
+INS-00017,PRJ-0002,Electrical,2024-09-02,2024-09-07,Sandra Aguilar,Fail,Closed
+INS-00018,PRJ-0002,Plumbing,2026-01-03,2026-01-06,Cameron Parker,Fail,Closed
+INS-00019,PRJ-0002,Electrical,2025-02-11,2025-02-14,Rebecca Valencia,Pass,Closed
+INS-00020,PRJ-0002,Structural,2025-02-20,2025-02-23,Christine Wright,Fail,Closed
+INS-00021,PRJ-0002,Electrical,2025-05-10,2025-05-11,Richard Henson,Fail,Closed
+INS-00022,PRJ-0002,Safety,2025-03-04,,Marc Moore,,Open
+INS-00023,PRJ-0002,Safety,2025-12-21,2025-12-24,Sharon Cherry,Conditional Pass,Closed
+INS-00024,PRJ-0002,Safety,2025-09-25,2025-09-29,Sierra Johnson,Fail,Closed
+INS-00025,PRJ-0003,Fire,2026-05-28,2026-06-01,Evelyn Galvan,Pass,Closed
+INS-00026,PRJ-0003,Structural,2025-08-01,2025-08-04,Sharon Cochran,Pass,Closed
+INS-00027,PRJ-0003,Structural,2026-03-01,2026-03-04,Richard Rodriguez,Conditional Pass,Closed
+INS-00028,PRJ-0003,Electrical,2026-06-04,2026-06-09,Shannon Walker,Conditional Pass,Closed
+INS-00029,PRJ-0003,Plumbing,2026-04-17,2026-04-19,Julia Torres,Fail,Closed
+INS-00030,PRJ-0003,Final,2026-06-11,2026-06-15,Crystal Johnson,Conditional Pass,Closed
+INS-00031,PRJ-0003,Final,2026-05-19,,Garrett Lin,,Open
+INS-00032,PRJ-0003,Fire,2026-06-14,2026-06-14,Diana May,Pass,Closed
+INS-00033,PRJ-0003,Electrical,2026-06-12,2026-06-14,William Herrera,Pass,Closed
+INS-00034,PRJ-0003,Structural,2026-05-29,2026-05-30,Ashley Waller,Conditional Pass,Closed
+INS-00035,PRJ-0003,Electrical,2026-03-06,2026-03-11,Victor Baker,Conditional Pass,Closed
+INS-00036,PRJ-0003,Final,2025-10-27,,Jeffrey Chandler,,Open
+INS-00037,PRJ-0003,Final,2026-05-27,2026-05-31,Larry Dixon,,Closed
+INS-00038,PRJ-0004,Electrical,2025-12-16,2025-12-19,Kenneth Scott,Pass,Closed
+INS-00039,PRJ-0004,Electrical,2026-06-14,2026-06-19,April Frost,Conditional Pass,Closed
+INS-00040,PRJ-0004,Plumbing,2025-12-01,2025-12-06,Michelle Harmon,Pass,Closed
+INS-00041,PRJ-0004,Electrical,2026-05-18,2026-05-21,Helen Jones,Pass,Closed
+INS-00042,PRJ-0004,Plumbing,2025-11-03,2025-11-04,Erin Edwards,Pass,Closed
+INS-00043,PRJ-0004,Structural,2025-07-18,2025-07-21,Michelle Evans,Pass,Closed
+INS-00044,PRJ-0004,Safety,2026-06-09,2026-06-14,Jason Powell,Pass,Closed
+INS-00045,PRJ-0004,Fire,2026-06-14,2026-06-14,Cameron Fisher,Pass,Closed
+INS-00046,PRJ-0004,Electrical,2026-04-16,2026-04-20,Megan Orr,Fail,Closed
+INS-00047,PRJ-0004,Structural,2025-08-25,2025-08-25,Elizabeth Kelley,Pass,Closed
+INS-00048,PRJ-0004,Fire,2025-12-01,2025-12-06,Dustin Jordan,Pass,Closed
+INS-00049,PRJ-0004,Safety,2026-05-07,2026-05-07,Mary Marshall,Pass,Closed
+INS-00050,PRJ-0004,Final,2026-01-04,2026-01-06,Daniel Kennedy,Pass,Closed
+INS-00051,PRJ-0004,Plumbing,2026-05-22,2026-05-25,Rebecca Jackson,Fail,Closed
+INS-00052,PRJ-0004,Plumbing,2025-08-11,,Jose Schultz,,Open
+INS-00053,PRJ-0004,Safety,2026-06-01,2026-06-04,Robert Potter,Fail,Closed
+INS-00054,PRJ-0005,Plumbing,2025-02-15,2025-02-16,Courtney Gonzalez,Pass,Closed
+INS-00055,PRJ-0005,Electrical,2025-11-13,2025-11-17,David Alvarez,Pass,Closed
+INS-00056,PRJ-0005,Final,2025-02-08,,Angel Perry,,Open
+INS-00057,PRJ-0005,Fire,2026-06-05,2026-06-08,Cheyenne Horton,Fail,Closed
+INS-00058,PRJ-0005,Fire,2025-10-01,2025-10-03,David Douglas Jr.,Pass,Closed
+INS-00059,PRJ-0005,Fire,2025-12-08,2025-12-12,Patricia Rodriguez,Pass,Closed
+INS-00060,PRJ-0005,Electrical,2026-05-04,2026-05-05,Christopher Rubio,Conditional Pass,Closed
+INS-00061,PRJ-0005,Safety,2025-10-04,2025-10-04,Amber Wright,Pass,Closed
+INS-00062,PRJ-0005,Safety,2025-04-10,2025-04-11,Joyce Solis,Fail,Closed
+INS-00063,PRJ-0005,Plumbing,2026-02-07,,Victoria Larson,,Open
+INS-00064,PRJ-0005,Final,2026-05-22,2026-05-22,Stephanie Salazar,Pass,Closed
+INS-00065,PRJ-0005,Fire,2025-09-25,2025-09-25,Kathy Rivas,Pass,Closed
+INS-00066,PRJ-0005,Plumbing,2026-06-06,2026-06-06,Stephanie Manning,Pass,Closed
+INS-00067,PRJ-0005,Electrical,2026-01-20,2026-01-24,David Wright,Conditional Pass,Closed
+INS-00068,PRJ-0005,Safety,2025-06-27,2025-06-29,Pamela Boyd,Conditional Pass,Closed
+INS-00069,PRJ-0005,Electrical,2026-04-10,2026-04-15,Denise Jones,Pass,Closed
