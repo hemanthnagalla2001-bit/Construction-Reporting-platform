@@ -1,0 +1,107 @@
+project_id,project_name,inspection_type,total_inspections,passed,failed,conditional_pass,open_count,pass_rate
+PRJ-0001,North Judithbury Plaza,Final,1.0,0.0,0.0,1.0,0.0,0.0
+PRJ-0001,North Judithbury Plaza,Fire,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0001,North Judithbury Plaza,Plumbing,3.0,1.0,0.0,1.0,0.0,50.0
+PRJ-0001,North Judithbury Plaza,Safety,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0001,North Judithbury Plaza,Structural,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0002,New Carolyn Tower,Electrical,4.0,2.0,2.0,0.0,0.0,50.0
+PRJ-0002,New Carolyn Tower,Final,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0002,New Carolyn Tower,Fire,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0002,New Carolyn Tower,Plumbing,2.0,0.0,2.0,0.0,0.0,0.0
+PRJ-0002,New Carolyn Tower,Safety,3.0,0.0,1.0,1.0,1.0,0.0
+PRJ-0002,New Carolyn Tower,Structural,1.0,0.0,1.0,0.0,0.0,0.0
+PRJ-0003,Ericmouth Center,Electrical,3.0,1.0,0.0,2.0,0.0,33.3
+PRJ-0003,Ericmouth Center,Final,4.0,0.0,0.0,1.0,2.0,0.0
+PRJ-0003,Ericmouth Center,Fire,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0003,Ericmouth Center,Plumbing,1.0,0.0,1.0,0.0,0.0,0.0
+PRJ-0003,Ericmouth Center,Structural,3.0,1.0,0.0,2.0,0.0,33.3
+PRJ-0004,New Kellystad Tower,Electrical,4.0,2.0,1.0,1.0,0.0,50.0
+PRJ-0004,New Kellystad Tower,Final,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0004,New Kellystad Tower,Fire,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0004,New Kellystad Tower,Plumbing,4.0,2.0,1.0,0.0,1.0,66.7
+PRJ-0004,New Kellystad Tower,Safety,3.0,2.0,1.0,0.0,0.0,66.7
+PRJ-0004,New Kellystad Tower,Structural,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0005,Michaelview Bridge,Electrical,4.0,2.0,0.0,2.0,0.0,50.0
+PRJ-0005,Michaelview Bridge,Final,2.0,1.0,0.0,0.0,1.0,100.0
+PRJ-0005,Michaelview Bridge,Fire,4.0,3.0,1.0,0.0,0.0,75.0
+PRJ-0005,Michaelview Bridge,Plumbing,3.0,2.0,0.0,0.0,1.0,100.0
+PRJ-0005,Michaelview Bridge,Safety,3.0,1.0,1.0,1.0,0.0,33.3
+PRJ-0006,Meganton Bridge,Electrical,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0006,Meganton Bridge,Final,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0006,Meganton Bridge,Fire,2.0,0.0,2.0,0.0,0.0,0.0
+PRJ-0006,Meganton Bridge,Plumbing,4.0,2.0,2.0,0.0,0.0,50.0
+PRJ-0006,Meganton Bridge,Safety,4.0,4.0,0.0,0.0,0.0,100.0
+PRJ-0006,Meganton Bridge,Structural,3.0,1.0,0.0,0.0,2.0,100.0
+PRJ-0007,Thomasberg Complex,Electrical,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0007,Thomasberg Complex,Final,4.0,2.0,1.0,1.0,0.0,50.0
+PRJ-0007,Thomasberg Complex,Fire,3.0,1.0,0.0,0.0,1.0,100.0
+PRJ-0007,Thomasberg Complex,Plumbing,2.0,1.0,0.0,1.0,0.0,50.0
+PRJ-0007,Thomasberg Complex,Safety,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0007,Thomasberg Complex,Structural,5.0,4.0,0.0,0.0,1.0,100.0
+PRJ-0008,Daviston Center,Electrical,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0008,Daviston Center,Final,1.0,0.0,0.0,1.0,0.0,0.0
+PRJ-0008,Daviston Center,Fire,4.0,3.0,0.0,0.0,1.0,100.0
+PRJ-0008,Daviston Center,Plumbing,1.0,0.0,0.0,0.0,1.0,0.0
+PRJ-0008,Daviston Center,Safety,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0008,Daviston Center,Structural,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0009,Tashatown Tower,Electrical,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0009,Tashatown Tower,Final,2.0,1.0,0.0,0.0,1.0,100.0
+PRJ-0009,Tashatown Tower,Plumbing,1.0,0.0,1.0,0.0,0.0,0.0
+PRJ-0009,Tashatown Tower,Safety,3.0,1.0,2.0,0.0,0.0,33.3
+PRJ-0009,Tashatown Tower,Structural,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0010,Teresaburgh Bridge,Final,4.0,3.0,0.0,1.0,0.0,75.0
+PRJ-0010,Teresaburgh Bridge,Fire,1.0,0.0,0.0,1.0,0.0,0.0
+PRJ-0010,Teresaburgh Bridge,Plumbing,2.0,1.0,1.0,0.0,0.0,50.0
+PRJ-0010,Teresaburgh Bridge,Safety,3.0,1.0,2.0,0.0,0.0,33.3
+PRJ-0010,Teresaburgh Bridge,Structural,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0011,New Mariotown Center,Electrical,2.0,0.0,1.0,1.0,0.0,0.0
+PRJ-0011,New Mariotown Center,Fire,2.0,0.0,2.0,0.0,0.0,0.0
+PRJ-0011,New Mariotown Center,Plumbing,3.0,1.0,0.0,1.0,1.0,50.0
+PRJ-0011,New Mariotown Center,Safety,4.0,4.0,0.0,0.0,0.0,100.0
+PRJ-0011,New Mariotown Center,Structural,1.0,0.0,1.0,0.0,0.0,0.0
+PRJ-0012,East Donna Bridge,Electrical,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0012,East Donna Bridge,Final,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0012,East Donna Bridge,Fire,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0012,East Donna Bridge,Plumbing,4.0,3.0,0.0,1.0,0.0,75.0
+PRJ-0012,East Donna Bridge,Structural,5.0,3.0,0.0,0.0,2.0,100.0
+PRJ-0013,Samuelhaven Complex,Electrical,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0013,Samuelhaven Complex,Final,3.0,1.0,0.0,1.0,1.0,50.0
+PRJ-0013,Samuelhaven Complex,Fire,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0013,Samuelhaven Complex,Plumbing,2.0,1.0,0.0,1.0,0.0,50.0
+PRJ-0013,Samuelhaven Complex,Safety,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0013,Samuelhaven Complex,Structural,2.0,0.0,1.0,0.0,1.0,0.0
+PRJ-0014,East Carloston Complex,Electrical,2.0,0.0,1.0,1.0,0.0,0.0
+PRJ-0014,East Carloston Complex,Fire,1.0,0.0,0.0,0.0,1.0,0.0
+PRJ-0014,East Carloston Complex,Plumbing,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0014,East Carloston Complex,Safety,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0014,East Carloston Complex,Structural,2.0,0.0,1.0,1.0,0.0,0.0
+PRJ-0015,Leeville Center,Electrical,4.0,3.0,0.0,0.0,1.0,100.0
+PRJ-0015,Leeville Center,Final,4.0,2.0,0.0,0.0,2.0,100.0
+PRJ-0015,Leeville Center,Fire,2.0,1.0,0.0,0.0,1.0,100.0
+PRJ-0015,Leeville Center,Plumbing,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0015,Leeville Center,Safety,1.0,0.0,1.0,0.0,0.0,0.0
+PRJ-0015,Leeville Center,Structural,4.0,1.0,0.0,2.0,1.0,33.3
+PRJ-0016,East Jamesside Plaza,Electrical,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0016,East Jamesside Plaza,Final,4.0,2.0,0.0,1.0,1.0,66.7
+PRJ-0016,East Jamesside Plaza,Plumbing,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0016,East Jamesside Plaza,Safety,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0016,East Jamesside Plaza,Structural,5.0,4.0,0.0,0.0,0.0,100.0
+PRJ-0017,North Sarabury Plaza,Electrical,2.0,0.0,0.0,2.0,0.0,0.0
+PRJ-0017,North Sarabury Plaza,Final,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0017,North Sarabury Plaza,Fire,4.0,2.0,0.0,2.0,0.0,50.0
+PRJ-0017,North Sarabury Plaza,Safety,3.0,2.0,0.0,1.0,0.0,66.7
+PRJ-0017,North Sarabury Plaza,Structural,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0018,Mitchellside Complex,Electrical,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0018,Mitchellside Complex,Final,5.0,3.0,0.0,1.0,1.0,75.0
+PRJ-0018,Mitchellside Complex,Plumbing,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0018,Mitchellside Complex,Safety,2.0,1.0,0.0,0.0,1.0,100.0
+PRJ-0018,Mitchellside Complex,Structural,3.0,1.0,1.0,1.0,0.0,33.3
+PRJ-0019,North Susan Facility,Electrical,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0019,North Susan Facility,Final,5.0,3.0,1.0,1.0,0.0,60.0
+PRJ-0019,North Susan Facility,Fire,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0019,North Susan Facility,Plumbing,4.0,3.0,0.0,0.0,1.0,100.0
+PRJ-0019,North Susan Facility,Safety,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0020,South Dianeshire Complex,Fire,5.0,3.0,0.0,0.0,2.0,100.0
+PRJ-0020,South Dianeshire Complex,Plumbing,5.0,3.0,1.0,1.0,0.0,60.0
+PRJ-0020,South Dianeshire Complex,Safety,6.0,3.0,0.0,2.0,1.0,60.0
+PRJ-0020,South Dianeshire Complex,Structural,2.0,1.0,1.0,0.0,0.0,50.0

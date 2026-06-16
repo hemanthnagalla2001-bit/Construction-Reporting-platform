@@ -1,0 +1,121 @@
+project_id,project_name,resource_type,resource_name,planned_hours,actual_hours,utilization_rate,actual_cost
+PRJ-0001,North Judithbury Plaza,Equipment,Concrete Mixer,832.5,705.8,84.8,119907.27399999999
+PRJ-0001,North Judithbury Plaza,Equipment,Crane,533.4,437.6,82.0,76229.211
+PRJ-0001,North Judithbury Plaza,Equipment,Excavator,766.5,640.7,83.6,108550.171
+PRJ-0001,North Judithbury Plaza,Labor,Concrete Crew,216.2,141.8,65.6,9244.907
+PRJ-0001,North Judithbury Plaza,Labor,General Labor Crew,579.2,396.7,68.5,22926.495
+PRJ-0001,North Judithbury Plaza,Labor,Masonry Crew,612.1,479.4,78.3,29863.622
+PRJ-0002,New Carolyn Tower,Equipment,Bulldozer,741.1,629.5,84.9,104337.45
+PRJ-0002,New Carolyn Tower,Equipment,Concrete Mixer,683.1,540.8,79.2,86900.993
+PRJ-0002,New Carolyn Tower,Equipment,Scaffolding Set,203.39999999999998,169.7,83.4,31633.184
+PRJ-0002,New Carolyn Tower,Labor,Concrete Crew,321.6,224.6,69.8,15829.992999999999
+PRJ-0002,New Carolyn Tower,Labor,Masonry Crew,568.7,428.4,75.3,22092.175000000003
+PRJ-0002,New Carolyn Tower,Labor,Plumbing Crew,763.2,547.1,71.7,26647.93
+PRJ-0003,Ericmouth Center,Equipment,Bulldozer,400.2,325.5,81.3,53247.58899999999
+PRJ-0003,Ericmouth Center,Equipment,Excavator,583.3,538.7,92.4,104829.484
+PRJ-0003,Ericmouth Center,Equipment,Forklift,445.2,397.1,89.2,73794.312
+PRJ-0003,Ericmouth Center,Labor,Carpentry Crew,284.2,176.6,62.1,11350.776
+PRJ-0003,Ericmouth Center,Labor,General Labor Crew,406.29999999999995,324.2,79.8,14911.162
+PRJ-0003,Ericmouth Center,Labor,Plumbing Crew,362.6,261.8,72.2,19993.744000000002
+PRJ-0004,New Kellystad Tower,Equipment,Bulldozer,622.4000000000001,494.0,79.4,75341.03099999999
+PRJ-0004,New Kellystad Tower,Equipment,Concrete Mixer,615.5,501.7,81.5,106895.681
+PRJ-0004,New Kellystad Tower,Equipment,Scaffolding Set,383.1,346.2,90.4,54266.653999999995
+PRJ-0004,New Kellystad Tower,Labor,Carpentry Crew,366.4,262.0,71.5,15105.167999999998
+PRJ-0004,New Kellystad Tower,Labor,General Labor Crew,373.1,350.2,93.9,21847.183
+PRJ-0004,New Kellystad Tower,Labor,Masonry Crew,729.2,573.3,78.6,35627.487
+PRJ-0005,Michaelview Bridge,Equipment,Excavator,524.8,428.8,81.7,52096.565
+PRJ-0005,Michaelview Bridge,Equipment,Generator,684.2,570.0,83.3,56001.625
+PRJ-0005,Michaelview Bridge,Equipment,Scaffolding Set,535.3,436.2,81.5,74545.934
+PRJ-0005,Michaelview Bridge,Labor,Concrete Crew,457.4,366.8,80.2,21400.001
+PRJ-0005,Michaelview Bridge,Labor,Electrical Crew,461.3,381.9,82.8,25423.02
+PRJ-0005,Michaelview Bridge,Labor,Plumbing Crew,400.0,347.9,87.0,22032.479
+PRJ-0006,Meganton Bridge,Equipment,Concrete Mixer,740.5,588.2,79.4,73224.854
+PRJ-0006,Meganton Bridge,Equipment,Crane,511.7,481.4,94.1,73885.18899999998
+PRJ-0006,Meganton Bridge,Equipment,Scaffolding Set,436.9,341.0,78.0,51721.311
+PRJ-0006,Meganton Bridge,Labor,Carpentry Crew,703.8,531.8,75.6,33768.703
+PRJ-0006,Meganton Bridge,Labor,Electrical Crew,506.29999999999995,381.3,75.3,19392.996
+PRJ-0006,Meganton Bridge,Labor,General Labor Crew,519.3,388.2,74.8,23094.48
+PRJ-0007,Thomasberg Complex,Equipment,Bulldozer,518.8,397.7,76.7,64362.274999999994
+PRJ-0007,Thomasberg Complex,Equipment,Excavator,622.6,577.4,92.7,80719.31499999999
+PRJ-0007,Thomasberg Complex,Equipment,Scaffolding Set,518.4,380.7,73.4,50400.168999999994
+PRJ-0007,Thomasberg Complex,Labor,Carpentry Crew,509.79999999999995,489.7,96.1,26824.796000000002
+PRJ-0007,Thomasberg Complex,Labor,Electrical Crew,764.1,622.4,81.5,45287.836
+PRJ-0007,Thomasberg Complex,Labor,General Labor Crew,375.0,318.6,85.0,21913.232
+PRJ-0008,Daviston Center,Equipment,Concrete Mixer,487.3,352.8,72.4,60295.373
+PRJ-0008,Daviston Center,Equipment,Crane,767.5,667.3,86.9,102078.717
+PRJ-0008,Daviston Center,Equipment,Scaffolding Set,711.4,632.5,88.9,93755.039
+PRJ-0008,Daviston Center,Labor,Carpentry Crew,413.5,311.9,75.4,21385.47
+PRJ-0008,Daviston Center,Labor,Concrete Crew,427.6,332.9,77.9,16473.231
+PRJ-0008,Daviston Center,Labor,Plumbing Crew,763.3,636.4,83.4,37855.719
+PRJ-0009,Tashatown Tower,Equipment,Concrete Mixer,565.6,386.5,68.3,53242.21
+PRJ-0009,Tashatown Tower,Equipment,Forklift,398.8,316.5,79.4,38501.151
+PRJ-0009,Tashatown Tower,Equipment,Generator,445.0,334.3,75.1,52166.451
+PRJ-0009,Tashatown Tower,Labor,Carpentry Crew,383.7,334.5,87.2,17916.6
+PRJ-0009,Tashatown Tower,Labor,Electrical Crew,522.9,412.5,78.9,34317.3
+PRJ-0009,Tashatown Tower,Labor,Masonry Crew,649.5,543.9000000000001,83.7,31417.166
+PRJ-0010,Teresaburgh Bridge,Equipment,Bulldozer,493.20000000000005,410.29999999999995,83.2,49726.172
+PRJ-0010,Teresaburgh Bridge,Equipment,Excavator,346.70000000000005,238.7,68.8,51933.539
+PRJ-0010,Teresaburgh Bridge,Equipment,Scaffolding Set,413.5,298.9,72.3,40556.117
+PRJ-0010,Teresaburgh Bridge,Labor,Concrete Crew,440.1,404.5,91.9,20585.567
+PRJ-0010,Teresaburgh Bridge,Labor,Electrical Crew,485.9,310.0,63.8,16531.65
+PRJ-0010,Teresaburgh Bridge,Labor,Masonry Crew,676.0,515.4,76.2,35278.375
+PRJ-0011,New Mariotown Center,Equipment,Bulldozer,447.0,310.6,69.5,50218.744000000006
+PRJ-0011,New Mariotown Center,Equipment,Concrete Mixer,683.2,537.7,78.7,100584.296
+PRJ-0011,New Mariotown Center,Equipment,Excavator,304.0,217.10000000000002,71.4,27847.126000000004
+PRJ-0011,New Mariotown Center,Labor,Carpentry Crew,314.2,246.1,78.3,12585.278999999999
+PRJ-0011,New Mariotown Center,Labor,Concrete Crew,698.4,512.3000000000001,73.4,30281.93
+PRJ-0011,New Mariotown Center,Labor,Electrical Crew,818.1,660.5,80.7,41374.558
+PRJ-0012,East Donna Bridge,Equipment,Concrete Mixer,631.5,467.79999999999995,74.1,93614.92
+PRJ-0012,East Donna Bridge,Equipment,Excavator,551.4,497.4,90.2,68172.831
+PRJ-0012,East Donna Bridge,Equipment,Scaffolding Set,713.5,549.3,77.0,72759.20999999999
+PRJ-0012,East Donna Bridge,Labor,Electrical Crew,575.5,422.4,73.4,23799.464
+PRJ-0012,East Donna Bridge,Labor,General Labor Crew,575.1,490.8,85.3,26428.789
+PRJ-0012,East Donna Bridge,Labor,Masonry Crew,594.4,554.4,93.3,40732.861999999994
+PRJ-0013,Samuelhaven Complex,Equipment,Bulldozer,359.09999999999997,297.9,83.0,49288.007
+PRJ-0013,Samuelhaven Complex,Equipment,Concrete Mixer,713.9,580.6,81.3,93177.856
+PRJ-0013,Samuelhaven Complex,Equipment,Generator,499.5,373.0,74.7,68001.008
+PRJ-0013,Samuelhaven Complex,Labor,Concrete Crew,523.0,405.9,77.6,24314.898
+PRJ-0013,Samuelhaven Complex,Labor,General Labor Crew,288.4,216.7,75.1,16141.976000000002
+PRJ-0013,Samuelhaven Complex,Labor,Masonry Crew,577.4,505.8,87.6,26407.637
+PRJ-0014,East Carloston Complex,Equipment,Concrete Mixer,774.2,582.4000000000001,75.2,80576.05600000001
+PRJ-0014,East Carloston Complex,Equipment,Forklift,211.7,140.7,66.5,28638.801
+PRJ-0014,East Carloston Complex,Equipment,Generator,411.1,354.4,86.2,51618.276
+PRJ-0014,East Carloston Complex,Labor,Concrete Crew,789.5999999999999,613.5,77.7,36577.439
+PRJ-0014,East Carloston Complex,Labor,General Labor Crew,869.7,674.0,77.5,32120.713999999996
+PRJ-0014,East Carloston Complex,Labor,Masonry Crew,365.0,312.5,85.6,15419.895
+PRJ-0015,Leeville Center,Equipment,Bulldozer,351.7,240.2,68.3,35891.443999999996
+PRJ-0015,Leeville Center,Equipment,Excavator,310.40000000000003,296.2,95.4,30356.228999999996
+PRJ-0015,Leeville Center,Equipment,Forklift,463.59999999999997,351.9,75.9,34809.565
+PRJ-0015,Leeville Center,Labor,General Labor Crew,472.7,374.7,79.3,21284.375
+PRJ-0015,Leeville Center,Labor,Masonry Crew,681.6,486.4,71.4,26977.806
+PRJ-0015,Leeville Center,Labor,Plumbing Crew,338.9,251.39999999999998,74.2,18328.956
+PRJ-0016,East Jamesside Plaza,Equipment,Bulldozer,539.7,436.2,80.8,56719.954
+PRJ-0016,East Jamesside Plaza,Equipment,Forklift,589.4,488.8,82.9,52990.404
+PRJ-0016,East Jamesside Plaza,Equipment,Generator,211.6,150.3,71.0,25297.481
+PRJ-0016,East Jamesside Plaza,Labor,Carpentry Crew,433.5,287.9,66.4,20945.593
+PRJ-0016,East Jamesside Plaza,Labor,Concrete Crew,752.3,642.9,85.5,44436.575000000004
+PRJ-0016,East Jamesside Plaza,Labor,Electrical Crew,698.2,540.7,77.4,30753.361
+PRJ-0017,North Sarabury Plaza,Equipment,Concrete Mixer,281.9,241.6,85.7,24249.86
+PRJ-0017,North Sarabury Plaza,Equipment,Crane,521.1,420.0,80.6,85150.62999999999
+PRJ-0017,North Sarabury Plaza,Equipment,Generator,693.8,558.0,80.4,80406.568
+PRJ-0017,North Sarabury Plaza,Labor,Carpentry Crew,642.3,577.3,89.9,32226.802999999996
+PRJ-0017,North Sarabury Plaza,Labor,Concrete Crew,658.6,587.5,89.2,36832.191000000006
+PRJ-0017,North Sarabury Plaza,Labor,Masonry Crew,361.2,314.6,87.1,24056.661
+PRJ-0018,Mitchellside Complex,Equipment,Bulldozer,536.0999999999999,401.5,74.9,27253.640999999996
+PRJ-0018,Mitchellside Complex,Equipment,Crane,398.1,322.9,81.1,50999.613
+PRJ-0018,Mitchellside Complex,Equipment,Generator,462.29999999999995,330.0,71.4,44969.136
+PRJ-0018,Mitchellside Complex,Labor,Concrete Crew,257.6,207.5,80.6,13194.123
+PRJ-0018,Mitchellside Complex,Labor,Electrical Crew,465.70000000000005,338.2,72.6,21085.086
+PRJ-0018,Mitchellside Complex,Labor,Masonry Crew,645.5,465.5,72.1,28890.048
+PRJ-0019,North Susan Facility,Equipment,Bulldozer,734.9,462.5,62.9,85445.714
+PRJ-0019,North Susan Facility,Equipment,Concrete Mixer,735.5999999999999,632.4,86.0,85125.283
+PRJ-0019,North Susan Facility,Equipment,Crane,628.5,532.5,84.7,99925.886
+PRJ-0019,North Susan Facility,Labor,Carpentry Crew,316.4,265.29999999999995,83.8,15056.318
+PRJ-0019,North Susan Facility,Labor,Concrete Crew,728.0,558.7,76.7,32494.487999999998
+PRJ-0019,North Susan Facility,Labor,Masonry Crew,452.0,376.6,83.3,20337.682
+PRJ-0020,South Dianeshire Complex,Equipment,Crane,255.6,207.7,81.3,34338.715000000004
+PRJ-0020,South Dianeshire Complex,Equipment,Forklift,780.4,631.8,81.0,89860.63
+PRJ-0020,South Dianeshire Complex,Equipment,Scaffolding Set,469.1,337.5,71.9,52312.649999999994
+PRJ-0020,South Dianeshire Complex,Labor,Concrete Crew,462.5,330.79999999999995,71.5,18057.606
+PRJ-0020,South Dianeshire Complex,Labor,General Labor Crew,205.5,171.3,83.4,12958.142
+PRJ-0020,South Dianeshire Complex,Labor,Plumbing Crew,515.4,365.5,70.9,26296.998999999996

@@ -1,0 +1,79 @@
+project_id,project_name,document_type,total_documents,approved,rejected,pending,overdue,approval_rate
+PRJ-0001,North Judithbury Plaza,Drawing,7.0,4.0,1.0,2.0,2.0,80.0
+PRJ-0001,North Judithbury Plaza,Permit,6.0,4.0,0.0,2.0,2.0,100.0
+PRJ-0001,North Judithbury Plaza,RFI,4.0,2.0,0.0,2.0,1.0,100.0
+PRJ-0001,North Judithbury Plaza,Submittal,6.0,3.0,2.0,1.0,0.0,60.0
+PRJ-0002,New Carolyn Tower,Drawing,2.0,1.0,1.0,0.0,0.0,50.0
+PRJ-0002,New Carolyn Tower,Permit,3.0,1.0,0.0,2.0,2.0,100.0
+PRJ-0002,New Carolyn Tower,RFI,8.0,3.0,0.0,5.0,5.0,100.0
+PRJ-0002,New Carolyn Tower,Submittal,5.0,3.0,0.0,2.0,2.0,100.0
+PRJ-0003,Ericmouth Center,Drawing,7.0,5.0,1.0,1.0,1.0,83.3
+PRJ-0003,Ericmouth Center,Permit,8.0,6.0,1.0,1.0,1.0,85.7
+PRJ-0003,Ericmouth Center,RFI,7.0,5.0,1.0,1.0,1.0,83.3
+PRJ-0003,Ericmouth Center,Submittal,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0004,New Kellystad Tower,Drawing,3.0,1.0,2.0,0.0,0.0,33.3
+PRJ-0004,New Kellystad Tower,Permit,3.0,1.0,1.0,1.0,0.0,50.0
+PRJ-0004,New Kellystad Tower,RFI,2.0,1.0,0.0,1.0,0.0,100.0
+PRJ-0004,New Kellystad Tower,Submittal,2.0,1.0,0.0,1.0,1.0,100.0
+PRJ-0005,Michaelview Bridge,Drawing,5.0,3.0,2.0,0.0,0.0,60.0
+PRJ-0005,Michaelview Bridge,Permit,3.0,0.0,0.0,3.0,3.0,0.0
+PRJ-0005,Michaelview Bridge,RFI,10.0,5.0,1.0,4.0,4.0,83.3
+PRJ-0005,Michaelview Bridge,Submittal,5.0,1.0,2.0,2.0,2.0,33.3
+PRJ-0006,Meganton Bridge,Drawing,4.0,4.0,0.0,0.0,0.0,100.0
+PRJ-0006,Meganton Bridge,Permit,9.0,5.0,2.0,2.0,2.0,71.4
+PRJ-0006,Meganton Bridge,RFI,2.0,1.0,0.0,1.0,0.0,100.0
+PRJ-0006,Meganton Bridge,Submittal,7.0,5.0,0.0,2.0,2.0,100.0
+PRJ-0007,Thomasberg Complex,Drawing,3.0,2.0,0.0,1.0,1.0,100.0
+PRJ-0007,Thomasberg Complex,Permit,6.0,4.0,0.0,2.0,2.0,100.0
+PRJ-0007,Thomasberg Complex,RFI,2.0,1.0,1.0,0.0,0.0,50.0
+PRJ-0007,Thomasberg Complex,Submittal,2.0,1.0,0.0,1.0,0.0,100.0
+PRJ-0008,Daviston Center,Drawing,1.0,0.0,0.0,1.0,1.0,0.0
+PRJ-0008,Daviston Center,Permit,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0008,Daviston Center,RFI,5.0,3.0,1.0,1.0,1.0,75.0
+PRJ-0008,Daviston Center,Submittal,5.0,2.0,1.0,2.0,2.0,66.7
+PRJ-0009,Tashatown Tower,Drawing,5.0,4.0,1.0,0.0,0.0,80.0
+PRJ-0009,Tashatown Tower,Permit,6.0,4.0,2.0,0.0,0.0,66.7
+PRJ-0009,Tashatown Tower,RFI,2.0,0.0,1.0,1.0,1.0,0.0
+PRJ-0009,Tashatown Tower,Submittal,1.0,1.0,0.0,0.0,0.0,100.0
+PRJ-0010,Teresaburgh Bridge,Permit,6.0,2.0,0.0,4.0,3.0,100.0
+PRJ-0010,Teresaburgh Bridge,Submittal,4.0,1.0,1.0,2.0,2.0,50.0
+PRJ-0011,New Mariotown Center,Drawing,5.0,4.0,1.0,0.0,0.0,80.0
+PRJ-0011,New Mariotown Center,Permit,5.0,2.0,1.0,2.0,2.0,66.7
+PRJ-0011,New Mariotown Center,RFI,7.0,3.0,3.0,1.0,1.0,50.0
+PRJ-0011,New Mariotown Center,Submittal,5.0,4.0,0.0,1.0,1.0,100.0
+PRJ-0012,East Donna Bridge,Drawing,9.0,4.0,2.0,3.0,1.0,66.7
+PRJ-0012,East Donna Bridge,Permit,5.0,3.0,0.0,2.0,1.0,100.0
+PRJ-0012,East Donna Bridge,RFI,4.0,3.0,0.0,1.0,1.0,100.0
+PRJ-0012,East Donna Bridge,Submittal,7.0,1.0,1.0,5.0,4.0,50.0
+PRJ-0013,Samuelhaven Complex,Drawing,6.0,2.0,0.0,4.0,4.0,100.0
+PRJ-0013,Samuelhaven Complex,Permit,6.0,3.0,1.0,2.0,2.0,75.0
+PRJ-0013,Samuelhaven Complex,RFI,7.0,2.0,1.0,4.0,4.0,66.7
+PRJ-0013,Samuelhaven Complex,Submittal,4.0,2.0,2.0,0.0,0.0,50.0
+PRJ-0014,East Carloston Complex,Drawing,3.0,2.0,0.0,1.0,1.0,100.0
+PRJ-0014,East Carloston Complex,Permit,2.0,2.0,0.0,0.0,0.0,100.0
+PRJ-0014,East Carloston Complex,RFI,5.0,3.0,0.0,2.0,1.0,100.0
+PRJ-0014,East Carloston Complex,Submittal,3.0,2.0,1.0,0.0,0.0,66.7
+PRJ-0015,Leeville Center,Drawing,4.0,3.0,0.0,1.0,1.0,100.0
+PRJ-0015,Leeville Center,Permit,4.0,2.0,1.0,1.0,1.0,66.7
+PRJ-0015,Leeville Center,RFI,4.0,3.0,0.0,1.0,1.0,100.0
+PRJ-0015,Leeville Center,Submittal,6.0,4.0,0.0,2.0,2.0,100.0
+PRJ-0016,East Jamesside Plaza,Drawing,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0016,East Jamesside Plaza,Permit,1.0,0.0,1.0,0.0,0.0,0.0
+PRJ-0016,East Jamesside Plaza,RFI,4.0,1.0,2.0,1.0,1.0,33.3
+PRJ-0016,East Jamesside Plaza,Submittal,4.0,3.0,1.0,0.0,0.0,75.0
+PRJ-0017,North Sarabury Plaza,Drawing,7.0,6.0,0.0,1.0,0.0,100.0
+PRJ-0017,North Sarabury Plaza,Permit,4.0,2.0,1.0,1.0,1.0,66.7
+PRJ-0017,North Sarabury Plaza,RFI,9.0,8.0,0.0,1.0,0.0,100.0
+PRJ-0017,North Sarabury Plaza,Submittal,4.0,3.0,1.0,0.0,0.0,75.0
+PRJ-0018,Mitchellside Complex,Drawing,4.0,1.0,2.0,1.0,1.0,33.3
+PRJ-0018,Mitchellside Complex,Permit,3.0,3.0,0.0,0.0,0.0,100.0
+PRJ-0018,Mitchellside Complex,RFI,2.0,1.0,0.0,1.0,1.0,100.0
+PRJ-0018,Mitchellside Complex,Submittal,5.0,4.0,1.0,0.0,0.0,80.0
+PRJ-0019,North Susan Facility,Drawing,8.0,3.0,2.0,3.0,3.0,60.0
+PRJ-0019,North Susan Facility,Permit,5.0,3.0,1.0,1.0,1.0,75.0
+PRJ-0019,North Susan Facility,RFI,3.0,0.0,0.0,3.0,3.0,0.0
+PRJ-0019,North Susan Facility,Submittal,8.0,6.0,1.0,1.0,1.0,85.7
+PRJ-0020,South Dianeshire Complex,Drawing,3.0,1.0,0.0,2.0,2.0,100.0
+PRJ-0020,South Dianeshire Complex,Permit,7.0,6.0,1.0,0.0,0.0,85.7
+PRJ-0020,South Dianeshire Complex,RFI,5.0,3.0,1.0,1.0,1.0,75.0
+PRJ-0020,South Dianeshire Complex,Submittal,4.0,2.0,0.0,2.0,1.0,100.0

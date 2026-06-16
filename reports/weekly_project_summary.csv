@@ -1,0 +1,21 @@
+report_week,project_id,project_name,status,percent_complete,total_budget,actual_cost,cost_variance_pct,open_inspection_count,overdue_rfi_count,overdue_submittal_count,safety_observation_count,project_health_score
+2026-06-16,PRJ-0001,North Judithbury Plaza,On Hold,100.0,3316256.32,3938687.88,-18.77,0,1,0,8,78.0
+2026-06-16,PRJ-0002,New Carolyn Tower,Delayed,100.0,865500.81,971223.44,-12.22,1,5,2,8,60.3
+2026-06-16,PRJ-0003,Ericmouth Center,Active,81.7,6954318.22,7793254.43,-12.06,2,1,0,4,78.8
+2026-06-16,PRJ-0004,New Kellystad Tower,On Hold,84.4,9808450.25,10750503.5,-9.6,1,0,1,14,74.9
+2026-06-16,PRJ-0005,Michaelview Bridge,On Hold,100.0,2288014.25,2669612.21,-16.68,2,4,2,10,64.9
+2026-06-16,PRJ-0006,Meganton Bridge,Active,57.2,4628262.88,4820298.09,-4.15,2,0,2,14,79.5
+2026-06-16,PRJ-0007,Thomasberg Complex,Active,39.5,11690831.29,12608205.6,-7.85,2,0,0,14,88.0
+2026-06-16,PRJ-0008,Daviston Center,On Hold,100.0,7139549.67,8141048.1,-14.03,2,1,2,7,77.9
+2026-06-16,PRJ-0009,Tashatown Tower,Completed,100.0,3827961.58,4803800.51,-25.49,1,1,0,6,71.1
+2026-06-16,PRJ-0010,Teresaburgh Bridge,On Hold,59.6,5714218.48,6095345.61,-6.67,0,0,2,4,81.3
+2026-06-16,PRJ-0011,New Mariotown Center,Completed,100.0,3570244.95,4114825.58,-15.25,1,1,1,11,66.9
+2026-06-16,PRJ-0012,East Donna Bridge,Completed,100.0,5815992.44,6873644.06,-18.19,2,1,4,14,62.4
+2026-06-16,PRJ-0013,Samuelhaven Complex,Completed,100.0,9758026.71,10315522.5,-5.71,2,4,0,12,76.6
+2026-06-16,PRJ-0014,East Carloston Complex,On Hold,64.9,2945205.26,3248065.84,-10.28,1,1,0,13,72.8
+2026-06-16,PRJ-0015,Leeville Center,On Hold,100.0,2105748.67,2426765.37,-15.24,5,1,2,14,65.2
+2026-06-16,PRJ-0016,East Jamesside Plaza,Delayed,100.0,4662959.1,5396060.07,-15.72,1,1,0,8,81.0
+2026-06-16,PRJ-0017,North Sarabury Plaza,Active,100.0,2257675.17,2607279.67,-15.49,0,0,0,4,81.6
+2026-06-16,PRJ-0018,Mitchellside Complex,Delayed,49.1,7352716.93,8735959.5,-18.81,2,1,0,6,78.7
+2026-06-16,PRJ-0019,North Susan Facility,Active,100.0,8339669.24,9487186.47,-13.76,1,3,1,5,78.1
+2026-06-16,PRJ-0020,South Dianeshire Complex,On Hold,100.0,5499800.38,6112973.94,-11.15,3,1,1,10,76.6
