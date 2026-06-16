@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.idea
+.vscode
+node_modules/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.venv/
+env/
