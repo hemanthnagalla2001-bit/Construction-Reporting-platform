@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Construction Reporting Platform</title>
+<link rel="stylesheet" href="css/styles.css" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+        <div class="brand">
+            <span class="brand-icon">&#127959;</span>
+            <span class="brand-text">Construction Reporting</span>
+        </div>
+        <nav class="nav">
+            <button class="nav-link active" data-section="executive">Executive Summary</button>
+            <button class="nav-link" data-section="cost">Cost Performance</button>
+            <button class="nav-link" data-section="inspections">Inspection Status</button>
+            <button class="nav-link" data-section="documents">Document Control</button>
+            <button class="nav-link" data-section="resources">Resource Utilization</button>
+            <button class="nav-link" data-section="changeorders">Change Orders</button>
+            <button class="nav-link" data-section="safety">Safety Metrics</button>
+        </nav>
+        <div class="sidebar-footer" id="generated-at">Loading...</div>
+    </aside>
+
+    <main class="content">
+        <section id="executive" class="page active">
+            <h1>Executive Summary</h1>
+            <div class="kpi-grid" id="exec-kpi-grid"></div>
+            <div class="panel">
+                <h2>Project Health Score</h2>
+                <div class="table-wrap">
+                    <table id="health-score-table">
+                        <thead>
+                            <tr><th>Project</th><th>Status</th><th>Cost Variance %</th>
+                                <th>Inspection Pass Rate</th><th>Health Score</th></tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="cost" class="page">
+            <h1>Cost Performance</h1>
+            <div class="kpi-grid" id="cost-kpi-grid"></div>
+            <div class="panel">
+                <h2>Budget vs Actual Cost by Project</h2>
+                <canvas id="costVarianceChart" height="110"></canvas>
+            </div>
+            <div class="panel">
+                <h2>Portfolio Cost Trend by Month</h2>
+                <canvas id="monthlyCostChart" height="110"></canvas>
+            </div>
+        </section>
+
+        <section id="inspections" class="page">
+            <h1>Inspection Status</h1>
+            <div class="kpi-grid" id="inspection-kpi-grid"></div>
+            <div class="panel">
+                <h2>Inspection Results</h2>
+                <canvas id="inspectionStatusChart" height="110"></canvas>
+            </div>
+        </section>
+
+        <section id="documents" class="page">
+            <h1>Document Control</h1>
+            <div class="kpi-grid" id="document-kpi-grid"></div>
+            <div class="panel">
+                <h2>Document Status by Type</h2>
+                <canvas id="documentStatusChart" height="110"></canvas>
+            </div>
+        </section>
+
+        <section id="resources" class="page">
+            <h1>Resource Utilization</h1>
+            <div class="kpi-grid" id="resource-kpi-grid"></div>
+            <div class="panel">
+                <h2>Utilization Rate by Resource</h2>
+                <canvas id="resourceUtilizationChart" height="110"></canvas>
+            </div>
+        </section>
+
+        <section id="changeorders" class="page">
+            <h1>Change Orders</h1>
+            <div class="kpi-grid" id="changeorder-kpi-grid"></div>
+            <div class="panel">
+                <h2>Change Order Value Trend</h2>
+                <canvas id="changeOrderTrendChart" height="110"></canvas>
+            </div>
+        </section>
+
+        <section id="safety" class="page">
+            <h1>Safety Metrics</h1>
+            <div class="kpi-grid" id="safety-kpi-grid"></div>
+            <div class="panel">
+                <h2>Observations by Severity</h2>
+                <canvas id="safetySeverityChart" height="110"></canvas>
+            </div>
+            <div class="panel">
+                <h2>Observations by Type</h2>
+                <canvas id="safetyTypeChart" height="110"></canvas>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
